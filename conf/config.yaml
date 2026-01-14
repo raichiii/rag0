@@ -1,0 +1,10 @@
+information_txt_path: information.txt
+retrieval_top_k: 3
+n_character_limit: 512
+n_character_limit_answer: 64
+
+hydra:
+  job_logging:
+    loggers:
+      httpx:
+        level: WARNING

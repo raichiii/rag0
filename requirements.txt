@@ -1,0 +1,6 @@
+h5py
+tqdm
+omegaconf
+hydra-core
+numpy
+ollama

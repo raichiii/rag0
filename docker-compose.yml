@@ -1,0 +1,21 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        - PYTHON_VERSION=${PYTHON_VERSION}
+        - OLLAMA_MODEL_MAIN=${OLLAMA_MODEL_MAIN}
+        - OLLAMA_MODEL_ENCODER=${OLLAMA_MODEL_ENCODER}
+        - TZ=Asia/Tokyo
+    environment:
+      - OLLAMA_MODEL_MAIN=${OLLAMA_MODEL_MAIN}
+      - OLLAMA_MODEL_ENCODER=${OLLAMA_MODEL_ENCODER}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - .:/app
+      - ollama_models:/root/.ollama/models
+    working_dir: /app
+    tty: true
+
+volumes:
+  ollama_models:
